@@ -1,0 +1,14 @@
+﻿<Window x:Class="OrszagokApp.EuropaiakWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Európai Országok" Height="300" Width="400">
+    <Grid>
+        <ListBox x:Name="lbEu">
+            <ListBox.ContextMenu>
+                <ContextMenu>
+                    <MenuItem Header="Mentés fájlba" Click="MenuMentes_Click"/>
+                </ContextMenu>
+            </ListBox.ContextMenu>
+        </ListBox>
+    </Grid>
+</Window>
