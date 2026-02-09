@@ -19,3 +19,4 @@ C:\Users\ZSzabolcs\source\repos\ZelenakSz_13.A_orszagokszk\ZelenakSz_13.A_orszag
 C:\Users\ZSzabolcs\source\repos\ZelenakSz_13.A_orszagokszk\ZelenakSz_13.A_orszagokszk\obj\Debug\net8.0-windows\ZelenakSz_13.A_orszagokszk.pdb
 C:\Users\ZSzabolcs\source\repos\ZelenakSz_13.A_orszagokszk\ZelenakSz_13.A_orszagokszk\obj\Debug\net8.0-windows\ZelenakSz_13.A_orszagokszk.genruntimeconfig.cache
 C:\Users\ZSzabolcs\source\repos\ZelenakSz_13.A_orszagokszk\ZelenakSz_13.A_orszagokszk\obj\Debug\net8.0-windows\ref\ZelenakSz_13.A_orszagokszk.dll
+C:\Users\ZSzabolcs\source\repos\ZelenakSz_13.A_orszagokszk\ZelenakSz_13.A_orszagokszk\obj\Debug\net8.0-windows\ZelenakSz_13.A_orszagokszk.sourcelink.json
